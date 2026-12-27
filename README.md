@@ -66,12 +66,16 @@
 
 ## 📷 界面截图
 
-> 把截图上传到 `screenshots/` 目录后，这里会自动显示。
 
-![智能朗读播放器](screenshots/smart-reader.png)
-![边听边读高亮](screenshots/listen-highlight.png)
-![阅读器隐藏工具栏](screenshots/reader-fullpage.png)
-![书城排行榜](screenshots/home-rank.png)
+<img width="558" height="985" alt="image" src="https://github.com/user-attachments/assets/b8a2aa93-8bfa-4862-914e-9f5852e6577a" />
+<img width="554" height="964" alt="image" src="https://github.com/user-attachments/assets/cf895104-2716-472e-a61a-7f366592ce29" />
+<img width="563" height="992" alt="image" src="https://github.com/user-attachments/assets/21f7dd08-6e94-4afb-b497-b9c3a8bbb0ba" />
+<img width="553" height="986" alt="image" src="https://github.com/user-attachments/assets/fe0fb102-96fb-49a1-a9e5-6cf04ea541ed" />
+<img width="557" height="982" alt="image" src="https://github.com/user-attachments/assets/f4fcb988-21e2-42ec-b51d-250e9d6d2077" />
+<img width="546" height="983" alt="image" src="https://github.com/user-attachments/assets/3ac553b6-e499-4d05-8315-efc57b3929f9" />
+<img width="556" height="993" alt="image" src="https://github.com/user-attachments/assets/6c9a83e5-8501-4649-958c-dfaf3fa43bd1" />
+
+
 
 ## 🛠️ 构建
 
